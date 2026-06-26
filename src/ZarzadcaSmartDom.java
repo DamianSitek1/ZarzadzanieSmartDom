@@ -17,7 +17,7 @@ public class ZarzadcaSmartDom {
         return listaUrzadzen;
     }
 
-    // Operacja zapisu (Wymóg nr 1 i 2)
+    // Operacja zapisu
     public void zapiszStanyDoPliku(String nazwaPliku) {
         try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(nazwaPliku))) {
             oos.writeObject(listaUrzadzen);
@@ -27,7 +27,7 @@ public class ZarzadcaSmartDom {
         }
     }
 
-    // Operacja odczytu (Wymóg nr 1 i 2)
+    // Operacja odczytu
     @SuppressWarnings("unchecked")
     public void wczytajStanyZPliku(String nazwaPliku) {
         try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(nazwaPliku))) {

@@ -51,7 +51,7 @@ public class MainGUI {
             }
         });
 
-        // Akcja: Pokaż listę
+        //Pokaż listę
         btnPokaz.addActionListener(e -> {
             StringBuilder sb = new StringBuilder("--- URZĄDZENIA W SYSTEMIE ---\n");
             for (Urzadzenie u : zarzadca.getListaUrzadzen()) {
